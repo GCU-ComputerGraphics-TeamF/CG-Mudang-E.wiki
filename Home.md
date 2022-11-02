@@ -2,7 +2,7 @@
 We are **Gachon University** computer graphics group F.  
 
 Our project objective is to tour Gachon University, with taking a "Mudang-E".  
-If you are a bacon university students, of course you know what the "Mudang-E" is.  
+If you are a Gachon university students, of course you know what the "Mudang-E" is.  
 
 <img width="1054" alt="스크린샷 2022-11-02 22 45 46" src="https://user-images.githubusercontent.com/71583831/199505631-0c0282f7-21f3-4119-a9c2-e910b1f40044.png">
 
