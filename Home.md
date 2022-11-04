@@ -1,15 +1,27 @@
 ## Hi there!
-We are **Gachon University** computer graphics group F.  
+# Computer-Graphics: Mudang Tour 
+**Welcome to Mudang-Tour Repository!**  
+CG - TermProject Team F  
 
-Our project objective is to tour Gachon University, with taking a "Mudang-E".  
-If you are a Gachon university students, of course you know what the "Mudang-E" is.  
+## Our project aims to **assist** students unfamiliar with school buildings.  
 
-<img width="1054" alt="스크린샷 2022-11-02 22 45 46" src="https://user-images.githubusercontent.com/71583831/199505631-0c0282f7-21f3-4119-a9c2-e910b1f40044.png">
+Have you ever been **confused** because you couldn't find a building?  
+How about using our Project to see it in advance?  
+<img width="1728" alt="Main" src="https://user-images.githubusercontent.com/71583831/199902144-68e00fee-3c1a-4009-b054-2dfe6c5e520e.png">  
 
-### 무당이: The electronic bus which made for Gachon University students.  
-![mblogthumb-phinf pstatic net](https://user-images.githubusercontent.com/71583831/199504982-769c37de-e70e-4b75-951a-c8c289f0914f.png)
 
-You can tour the school and _**able to get an information**_ about each buildings!  
-Why don't you join our journey? 
+## Functionality 
 
-To get started, clone our project and run!
+**Realistic modelling**  
+<img width="1248" alt="model1" src="https://user-images.githubusercontent.com/71583831/199902251-221f63bc-6755-4093-bea0-3525b63b7097.png">  
+<img width="309" alt="model2" src="https://user-images.githubusercontent.com/71583831/199902283-fc57d276-a9c5-473c-8472-479b1656f779.png">  
+
+As you can see above images, our 3D model is very obvious to notices what it is.  
+(By Blender)  
+
+**Information center**  
+<img width="1728" alt="information_scr_ex1" src="https://user-images.githubusercontent.com/71583831/199902378-00ac44b8-d15d-46ba-a8fe-7bb77137178b.png">  
+<img width="1728" alt="information_scr_ex2" src="https://user-images.githubusercontent.com/71583831/199902409-00e314fe-1c43-4eee-b358-80e3435386c9.png">  
+
+We show each building/statue's information that user can notice about it.  
+
